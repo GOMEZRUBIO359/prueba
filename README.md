@@ -31,3 +31,9 @@
 5. npm run dev
 6. php artisan migrate
 7. php artisan serve
+
+---
+
+## Credenciales 
+operador@prueba.com
+1234567890
